@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-30T22:28:00Z",
+  "lastCheckedAt": "2026-12-01T15:58:31Z",
   "sourceUrl": "https://zaneco.ph/category/power-interruption-update/",
   "notices": [
     {
@@ -17,6 +17,30 @@
       "status": "pending_detail",
       "leadDate": "2026-12-02",
       "id": "das-2026-12-02"
+    },
+    {
+      "areaSystem": "DAS",
+      "title": "Notice of Scheduled Power Interruption DAS – December 4, 2026",
+      "sourceUrl": "https://zaneco.ph/2026/12/01/notice-of-scheduled-power-interruption-das-december-4-2026/",
+      "status": "pending_detail",
+      "leadDate": "2026-12-04",
+      "id": "das-2026-12-04"
+    },
+    {
+      "areaSystem": "DAS",
+      "title": "Notice of Emergency Schedule Power Interruption DAS – December 2, 2026",
+      "sourceUrl": "https://zaneco.ph/2026/12/01/notice-of-emergency-schedule-power-interruption-das-december-2-2026/",
+      "status": "pending_detail",
+      "leadDate": "2026-12-02",
+      "id": "das-2026-12-02-2"
+    },
+    {
+      "areaSystem": "PAS",
+      "title": "Notice of  Scheduled Power Interruption PAS – December 4, 2026",
+      "sourceUrl": "https://zaneco.ph/2026/12/01/notice-of-scheduled-power-interruption-pas-december-4-2026/",
+      "status": "pending_detail",
+      "leadDate": "2026-12-04",
+      "id": "pas-2026-12-04"
     }
   ]
 }
