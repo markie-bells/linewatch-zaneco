@@ -1,15 +1,7 @@
 {
-  "lastCheckedAt": "2026-12-13T21:23:37Z",
+  "lastCheckedAt": "2026-12-14T13:57:16Z",
   "sourceUrl": "https://zaneco.ph/category/power-interruption-update/",
   "notices": [
-    {
-      "areaSystem": "DAS",
-      "title": "Notice of Scheduled Power Interruption DAS – December 11, 2026",
-      "sourceUrl": "https://zaneco.ph/2026/12/09/notice-of-scheduled-power-interruption-das-december-11-2026/",
-      "status": "pending_detail",
-      "leadDate": "2026-12-11",
-      "id": "das-2026-12-11"
-    },
     {
       "areaSystem": "NGCP",
       "title": "NGCP Notice of Scheduled Power Interruption – December 13, 2026",
@@ -25,6 +17,14 @@
       "status": "pending_detail",
       "leadDate": "2026-12-16",
       "id": "das-2026-12-16"
+    },
+    {
+      "areaSystem": "PAS",
+      "title": "Notice of Scheduled Power Interruption PAS – December 18, 2026",
+      "sourceUrl": "https://zaneco.ph/2026/12/14/notice-of-scheduled-power-interruption-pas-december-18-2026/",
+      "status": "pending_detail",
+      "leadDate": "2026-12-18",
+      "id": "pas-2026-12-18"
     }
   ]
 }
