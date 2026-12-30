@@ -1,5 +1,14 @@
 {
-  "lastCheckedAt": "2026-12-29T23:30:15Z",
+  "lastCheckedAt": "2026-12-30T06:10:02Z",
   "sourceUrl": "https://zaneco.ph/category/power-interruption-update/",
-  "notices": []
+  "notices": [
+    {
+      "areaSystem": "LAS",
+      "title": "Notice of Scheduled Power Interruption LAS – December 31, 2026",
+      "sourceUrl": "https://zaneco.ph/2026/12/30/notice-of-scheduled-power-interruption-las-december-31-2026/",
+      "status": "pending_detail",
+      "leadDate": "2026-12-31",
+      "id": "las-2026-12-31"
+    }
+  ]
 }
